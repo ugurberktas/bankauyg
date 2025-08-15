@@ -1,0 +1,703 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B746D7D7-715B-43CC-A2CC-290F60B2B660}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BANKA1._0</RootNamespace>
+    <AssemblyName>BANKA1.0</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.ExpressApp.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v18.1.Drawing, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Persistent.Base.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Sparkline.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPdfViewer.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BANKADataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BANKADataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BANKADataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="girişEkranı0.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="girişEkranı0.Designer.cs">
+      <DependentUpon>girişEkranı0.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\girişEkranı1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\girişEkranı1.Designer.cs">
+      <DependentUpon>girişEkranı1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\musteri_ayarlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\musteri_ayarlar.Designer.cs">
+      <DependentUpon>musteri_ayarlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\musteri_doviz.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\musteri_doviz.Designer.cs">
+      <DependentUpon>musteri_doviz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\Musteri_kayıt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\Musteri_kayıt.Designer.cs">
+      <DependentUpon>Musteri_kayıt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\musteri_para_islemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\musteri_para_islemleri.Designer.cs">
+      <DependentUpon>musteri_para_islemleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_ayarlar_guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_ayarlar_guncelle.Designer.cs">
+      <DependentUpon>musteri_ayarlar_guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_ayarlar_hesapsil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_ayarlar_hesapsil.Designer.cs">
+      <DependentUpon>musteri_ayarlar_hesapsil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_ayarlar_sifre_değiştir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_ayarlar_sifre_değiştir.Designer.cs">
+      <DependentUpon>musteri_ayarlar_sifre_değiştir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_doviz_islem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_doviz_islem.Designer.cs">
+      <DependentUpon>musteri_doviz_islem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_fatura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_fatura.Designer.cs">
+      <DependentUpon>musteri_fatura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_havale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_havale.Designer.cs">
+      <DependentUpon>musteri_havale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_hesap_acma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_hesap_acma.Designer.cs">
+      <DependentUpon>musteri_hesap_acma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_hesap_bilgileri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_hesap_bilgileri.Designer.cs">
+      <DependentUpon>musteri_hesap_bilgileri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_otomatik_ödeme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_otomatik_ödeme.Designer.cs">
+      <DependentUpon>musteri_otomatik_ödeme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_sifre_forget.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_sifre_forget.Designer.cs">
+      <DependentUpon>musteri_sifre_forget.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\müsteri_hesap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\müsteri_hesap.Designer.cs">
+      <DependentUpon>müsteri_hesap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_ayarlar_hesapsil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_ayarlar_hesapsil.Designer.cs">
+      <DependentUpon>personel_ayarlar_hesapsil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_ayarlar_izin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_ayarlar_izin.Designer.cs">
+      <DependentUpon>personel_ayarlar_izin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_ayarlar_sifre_degistir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_ayarlar_sifre_degistir.Designer.cs">
+      <DependentUpon>personel_ayarlar_sifre_degistir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_mesaj.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_mesaj.Designer.cs">
+      <DependentUpon>personel_mesaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_ekle.Designer.cs">
+      <DependentUpon>personel_musteri_ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_guncelle.Designer.cs">
+      <DependentUpon>personel_musteri_guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_hesap_sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_hesap_sil.Designer.cs">
+      <DependentUpon>personel_musteri_hesap_sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\personel_musteri_islemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\personel_musteri_islemleri.Designer.cs">
+      <DependentUpon>personel_musteri_islemleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_listele.Designer.cs">
+      <DependentUpon>personel_musteri_listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_para _cek.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_para _cek.Designer.cs">
+      <DependentUpon>personel_musteri_para _cek.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_para_yatır.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_para_yatır.Designer.cs">
+      <DependentUpon>personel_musteri_para_yatır.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personel_musteri_sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personel_musteri_sil.Designer.cs">
+      <DependentUpon>personel_musteri_sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yoneticiKASA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yoneticiKASA.Designer.cs">
+      <DependentUpon>yoneticiKASA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteriEkranı.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteriEkranı.Designer.cs">
+      <DependentUpon>musteriEkranı.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musterigiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musterigiris.Designer.cs">
+      <DependentUpon>musterigiris.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\personelAyarlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\personelAyarlar.Designer.cs">
+      <DependentUpon>personelAyarlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personelEkranı.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personelEkranı.Designer.cs">
+      <DependentUpon>personelEkranı.cs</DependentUpon>
+    </Compile>
+    <Compile Include="personelGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="personelGiris.Designer.cs">
+      <DependentUpon>personelGiris.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PersonelGünSonu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PersonelGünSonu.Designer.cs">
+      <DependentUpon>PersonelGünSonu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="yoneticiSubeler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yoneticiSubeler.Designer.cs">
+      <DependentUpon>yoneticiSubeler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\yonetici_ayarlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\yonetici_ayarlar.Designer.cs">
+      <DependentUpon>yonetici_ayarlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_ayarlar_kasaislemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_ayarlar_kasaislemleri.Designer.cs">
+      <DependentUpon>yonetici_ayarlar_kasaislemleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_ayarlar_sifre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_ayarlar_sifre.Designer.cs">
+      <DependentUpon>yonetici_ayarlar_sifre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_kasa_islemleri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_kasa_islemleri.Designer.cs">
+      <DependentUpon>yonetici_kasa_islemleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_mesaj.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_mesaj.Designer.cs">
+      <DependentUpon>yonetici_mesaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_personel_ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_personel_ekle.Designer.cs">
+      <DependentUpon>yonetici_personel_ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_personel_güncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_personel_güncelle.Designer.cs">
+      <DependentUpon>yonetici_personel_güncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_personel_listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_personel_listele.Designer.cs">
+      <DependentUpon>yonetici_personel_listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_personel_sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_personel_sil.Designer.cs">
+      <DependentUpon>yonetici_personel_sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_rapor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_rapor.Designer.cs">
+      <DependentUpon>yonetici_rapor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_sifre_degistir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_sifre_degistir.Designer.cs">
+      <DependentUpon>yonetici_sifre_degistir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_sube_listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_sube_listele.Designer.cs">
+      <DependentUpon>yonetici_sube_listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetici_sube_sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetici_sube_sil.Designer.cs">
+      <DependentUpon>yonetici_sube_sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yonetiEkran.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yonetiEkran.Designer.cs">
+      <DependentUpon>yonetiEkran.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yöneticigiriss.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yöneticigiriss.Designer.cs">
+      <DependentUpon>yöneticigiriss.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DURSUNLAR\yöneticiNot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DURSUNLAR\yöneticiNot.Designer.cs">
+      <DependentUpon>yöneticiNot.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="girişEkranı0.resx">
+      <DependentUpon>girişEkranı0.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\girişEkranı1.resx">
+      <DependentUpon>girişEkranı1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteriEkranı.resx">
+      <DependentUpon>musteriEkranı.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musterigiris.resx">
+      <DependentUpon>musterigiris.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\musteri_ayarlar.resx">
+      <DependentUpon>musteri_ayarlar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\musteri_doviz.resx">
+      <DependentUpon>musteri_doviz.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\Musteri_kayıt.resx">
+      <DependentUpon>Musteri_kayıt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\musteri_para_islemleri.resx">
+      <DependentUpon>musteri_para_islemleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_ayarlar_guncelle.resx">
+      <DependentUpon>musteri_ayarlar_guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_ayarlar_hesapsil.resx">
+      <DependentUpon>musteri_ayarlar_hesapsil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_ayarlar_sifre_değiştir.resx">
+      <DependentUpon>musteri_ayarlar_sifre_değiştir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_doviz_islem.resx">
+      <DependentUpon>musteri_doviz_islem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_fatura.resx">
+      <DependentUpon>musteri_fatura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_havale.resx">
+      <DependentUpon>musteri_havale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_hesap_acma.resx">
+      <DependentUpon>musteri_hesap_acma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_hesap_bilgileri.resx">
+      <DependentUpon>musteri_hesap_bilgileri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_otomatik_ödeme.resx">
+      <DependentUpon>musteri_otomatik_ödeme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_sifre_forget.resx">
+      <DependentUpon>musteri_sifre_forget.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\müsteri_hesap.resx">
+      <DependentUpon>müsteri_hesap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\personelAyarlar.resx">
+      <DependentUpon>personelAyarlar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personelEkranı.resx">
+      <DependentUpon>personelEkranı.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personelGiris.resx">
+      <DependentUpon>personelGiris.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PersonelGünSonu.resx">
+      <DependentUpon>PersonelGünSonu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_ayarlar_hesapsil.resx">
+      <DependentUpon>personel_ayarlar_hesapsil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_ayarlar_izin.resx">
+      <DependentUpon>personel_ayarlar_izin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_ayarlar_sifre_degistir.resx">
+      <DependentUpon>personel_ayarlar_sifre_degistir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_mesaj.resx">
+      <DependentUpon>personel_mesaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_ekle.resx">
+      <DependentUpon>personel_musteri_ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_guncelle.resx">
+      <DependentUpon>personel_musteri_guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_hesap_sil.resx">
+      <DependentUpon>personel_musteri_hesap_sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\personel_musteri_islemleri.resx">
+      <DependentUpon>personel_musteri_islemleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_listele.resx">
+      <DependentUpon>personel_musteri_listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_para _cek.resx">
+      <DependentUpon>personel_musteri_para _cek.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_para_yatır.resx">
+      <DependentUpon>personel_musteri_para_yatır.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="personel_musteri_sil.resx">
+      <DependentUpon>personel_musteri_sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="yoneticiKASA.resx">
+      <DependentUpon>yoneticiKASA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yoneticiSubeler.resx">
+      <DependentUpon>yoneticiSubeler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\yonetici_ayarlar.resx">
+      <DependentUpon>yonetici_ayarlar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_ayarlar_kasaislemleri.resx">
+      <DependentUpon>yonetici_ayarlar_kasaislemleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_ayarlar_sifre.resx">
+      <DependentUpon>yonetici_ayarlar_sifre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_kasa_islemleri.resx">
+      <DependentUpon>yonetici_kasa_islemleri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_mesaj.resx">
+      <DependentUpon>yonetici_mesaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_personel_ekle.resx">
+      <DependentUpon>yonetici_personel_ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_personel_güncelle.resx">
+      <DependentUpon>yonetici_personel_güncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_personel_listele.resx">
+      <DependentUpon>yonetici_personel_listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_personel_sil.resx">
+      <DependentUpon>yonetici_personel_sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_rapor.resx">
+      <DependentUpon>yonetici_rapor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_sifre_degistir.resx">
+      <DependentUpon>yonetici_sifre_degistir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_sube_listele.resx">
+      <DependentUpon>yonetici_sube_listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetici_sube_sil.resx">
+      <DependentUpon>yonetici_sube_sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yonetiEkran.resx">
+      <DependentUpon>yonetiEkran.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yöneticigiriss.resx">
+      <DependentUpon>yöneticigiriss.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DURSUNLAR\yöneticiNot.resx">
+      <DependentUpon>yöneticiNot.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="BANKADataSet.xsc">
+      <DependentUpon>BANKADataSet.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet.xss">
+      <DependentUpon>BANKADataSet.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet1.xsc">
+      <DependentUpon>BANKADataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet1.xss">
+      <DependentUpon>BANKADataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet2.xsc">
+      <DependentUpon>BANKADataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet2.xss">
+      <DependentUpon>BANKADataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet3.xsc">
+      <DependentUpon>BANKADataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet3.xss">
+      <DependentUpon>BANKADataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet4.xsc">
+      <DependentUpon>BANKADataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet4.xss">
+      <DependentUpon>BANKADataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet5.xsc">
+      <DependentUpon>BANKADataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet5.xss">
+      <DependentUpon>BANKADataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet6.xsc">
+      <DependentUpon>BANKADataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet6.xss">
+      <DependentUpon>BANKADataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet7.xsc">
+      <DependentUpon>BANKADataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="BANKADataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BANKADataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BANKADataSet7.xss">
+      <DependentUpon>BANKADataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

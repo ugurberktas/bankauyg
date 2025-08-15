@@ -1,0 +1,305 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BANKA1._0.girişEkranı0" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABACIAAAAAAACAAAACAIAHAAgAAAwAADggiAA=</HashCode>
+      <FileName>girişEkranı0.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_ayarlar_guncelle" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAIAAAADAABAAAEASAAEACAACA9A8AIAAggAABAAA=</HashCode>
+      <FileName>musteri_ayarlar_guncelle.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_ayarlar_hesapsil" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAAKAAAEQAIAIBAAAAgBAAA=</HashCode>
+      <FileName>musteri_ayarlar_hesapsil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_ayarlar_sifre_değiştir" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAACAAAAAAAACAAAACQAAEQAsAIhAAAggQAAA=</HashCode>
+      <FileName>musteri_ayarlar_sifre_değiştir.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_doviz_islem" Collapsed="true">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACQAAAAAAACAAAQCAMAHAAAAAAAAAPgAAAA=</HashCode>
+      <FileName>musteri_doviz_islem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_fatura" Collapsed="true">
+    <Position X="9.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAECCAAAAAAAACAAgBCAAAAAAkAICQAAAAAAAA=</HashCode>
+      <FileName>musteri_fatura.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_havale" Collapsed="true">
+    <Position X="11" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAACAAAAAAAESAAgBCEAAEQAsAICAAAAAAAAA=</HashCode>
+      <FileName>musteri_havale.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_hesap_acma" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAMCAAAAQAAACAAgACAgAIwAsAIGAAgAAQAAI=</HashCode>
+      <FileName>musteri_hesap_acma.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_hesap_bilgileri" Collapsed="true">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>+AEAAQAAACAAAJIgBACAAAACAAAAAAAAMCAAAAAAAAA=</HashCode>
+      <FileName>musteri_hesap_bilgileri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_otomatik_ödeme" Collapsed="true">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAgACAAAAAAlAICQAAAAgAAA=</HashCode>
+      <FileName>musteri_otomatik_ödeme.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteri_sifre_forget" Collapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAACASAAUACAAAkQAsAIAAAgAgBAAA=</HashCode>
+      <FileName>musteri_sifre_forget.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musteriEkranı" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gDCDAIASuDQIgCKAAACEEBACIAICAFwCEABBQPx3CAQ=</HashCode>
+      <FileName>musteriEkranı.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.musterigiris" Collapsed="true">
+    <Position X="9.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAIAAAAjAAASAgAAyAAAAGAAAkAAsAAAgAAABAAAA=</HashCode>
+      <FileName>musterigiris.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_ayarlar_hesapsil" Collapsed="true">
+    <Position X="11" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAACAAAABAAACAQAACAAAEQAIAIBAAAAgBACA=</HashCode>
+      <FileName>personel_ayarlar_hesapsil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_ayarlar_izin" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAQAADAAEAAAAISAAAACAABEwAMAICAAAAAAAgA=</HashCode>
+      <FileName>personel_ayarlar_izin.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_ayarlar_sifre_degistir" Collapsed="true">
+    <Position X="2.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BQAAAABAQCAAAABAAACAAAACAAAEQAsAIhAYAggQAKA=</HashCode>
+      <FileName>personel_ayarlar_sifre_degistir.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_mesaj" Collapsed="true">
+    <Position X="4" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAACgABAAAAACAIAACAAAIAAMAIJAAACAgAAA=</HashCode>
+      <FileName>personel_mesaj.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_ekle" Collapsed="true">
+    <Position X="5.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACAABAQAAASAAEACAgKI0AtAIAAAgAABAAA=</HashCode>
+      <FileName>personel_musteri_ekle.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_guncelle" Collapsed="true">
+    <Position X="7.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAABCAABAACAASAAEACAAIM0CsAIABAgAgBAAA=</HashCode>
+      <FileName>personel_musteri_guncelle.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_hesap_sil" Collapsed="true">
+    <Position X="9.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAEAAAACAAAACAAAEAAkAICAAAAgAQAA=</HashCode>
+      <FileName>personel_musteri_hesap_sil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_listele" Collapsed="true">
+    <Position X="11" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAEICAAAAAAAACIAQADAAigACAIAAAAABAgAgA=</HashCode>
+      <FileName>personel_musteri_listele.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_para__cek" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACAAAAQAAACAAAACEAIEQAIAICAAAAgAAAA=</HashCode>
+      <FileName>personel_musteri_para _cek.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_para_yatır" Collapsed="true">
+    <Position X="2.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACAMAAAAAACAAAACEAAAQAIIICAAAAAAAAA=</HashCode>
+      <FileName>personel_musteri_para_yatır.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personel_musteri_sil" Collapsed="true">
+    <Position X="4" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACAAAAAAAACAAAACAgCAgAAAIAAAAAAAAAA=</HashCode>
+      <FileName>personel_musteri_sil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personelEkranı" Collapsed="true">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>iBABACAS/CEJgCIBAIDEEAACYAIiAEwAEABBQBNwSAQ=</HashCode>
+      <FileName>personelEkranı.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.personelGiris" Collapsed="true">
+    <Position X="7.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAIAAAACAACACgAACAgAACAAAAAAsAAAgAAABABAA=</HashCode>
+      <FileName>personelGiris.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.PersonelGünSonu" Collapsed="true">
+    <Position X="9.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAABAAACAAAAEIAISAQAACUIIGgAsAIDAAABAAAAA=</HashCode>
+      <FileName>PersonelGünSonu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_ayarlar_kasaislemleri" Collapsed="true">
+    <Position X="11" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAACAAAAAAAACAAAACAAAEQAkAIgAAAggQAAA=</HashCode>
+      <FileName>yonetici_ayarlar_kasaislemleri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_ayarlar_sifre" Collapsed="true">
+    <Position X="0.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABCAAAAAAEIiAAQACAAIMECgAIABAAAAAAAA=</HashCode>
+      <FileName>yonetici_ayarlar_sifre.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_kasa_islemleri" Collapsed="true">
+    <Position X="2.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYCIAAAACACAAAAAYCAAAACAACAMAsQICgAAABAAAA=</HashCode>
+      <FileName>yonetici_kasa_islemleri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_mesaj" Collapsed="true">
+    <Position X="4" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAACgAAAAAAACAIAACAAAIAAsAIJAAACAgAAA=</HashCode>
+      <FileName>yonetici_mesaj.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_personel_ekle" Collapsed="true">
+    <Position X="5.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAIACAABAAAgEyAAEACAgLA9AsAIAAAgAABAAA=</HashCode>
+      <FileName>yonetici_personel_ekle.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_personel_güncelle" Collapsed="true">
+    <Position X="7.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABCAABAAAAEyAAMACAAAM/CsAIABAgAgBAAA=</HashCode>
+      <FileName>yonetici_personel_güncelle.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_personel_listele" Collapsed="true">
+    <Position X="9.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAISAAABAAACCAAAgCBAmAAgAIAAAAAAIgAgA=</HashCode>
+      <FileName>yonetici_personel_listele.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_personel_sil" Collapsed="true">
+    <Position X="11" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAgCAgAAAIBAAAAAAAAA=</HashCode>
+      <FileName>yonetici_personel_sil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_rapor" Collapsed="true">
+    <Position X="0.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAACABCAAAAAAAAKQAAACIAIAAAIACAQAAEAAAAA=</HashCode>
+      <FileName>yonetici_rapor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_sifre_degistir" Collapsed="true">
+    <Position X="2.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAABAQCAAAAACAACAAAACAAAEQAkAIgAYAggQAKA=</HashCode>
+      <FileName>yonetici_sifre_degistir.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_sube_listele" Collapsed="true">
+    <Position X="4" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAACAAIBAAAACBQAACIAACAAgADAABAEAAQBA=</HashCode>
+      <FileName>yonetici_sube_listele.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetici_sube_sil" Collapsed="true">
+    <Position X="5.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACAAAAAAAACAAAACAgCAgAAAIAAAAAAAAAA=</HashCode>
+      <FileName>yonetici_sube_sil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yoneticiKASA" Collapsed="true">
+    <Position X="7.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAACAAAAAgAACAAAACAAAEAAmAAAAAAAgAAAA=</HashCode>
+      <FileName>yoneticiKASA.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yoneticiSubeler" Collapsed="true">
+    <Position X="9.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAICAAEAKBAIM0AtSIEACAAgAAEA=</HashCode>
+      <FileName>yoneticiSubeler.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yöneticigiriss" Collapsed="true">
+    <Position X="0.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAIAABACQAAgAgAACAQAACAACAAAsAAAgAAABCAAA=</HashCode>
+      <FileName>yöneticigiriss.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BANKA1._0.yonetiEkran" Collapsed="true">
+    <Position X="11" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gDCDAAgSPDQIoCKBAACEEAACYAICAEwAEAABQP53CAY=</HashCode>
+      <FileName>yonetiEkran.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
